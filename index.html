@@ -1,0 +1,2025 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="auto">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Website Undangan Pernikahan Yohan & Fifi</title>
+    
+    <!-- SEO Tags -->
+    <meta name="description" content="Undangan pernikahan Mikael Yohanes Sale (Yohan) dan Grasiana Stefani Panga (Fifi). 14 November 2025">
+    <meta name="keywords" content="undangan, wedding, undangan digital, undangan online">
+    <meta property="og:title" content="Undangan Pernikahan Yohan & Fifi">
+    <meta property="og:description" content="Website Undangan Pernikahan Yohan dan Fifi Secara Online">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://website-undangan-anda.com/">
+    <meta property="og:title" content="Undangan Pernikahan Yohan & Fifi">
+    <meta property="og:description" content="Kami mengundang Anda untuk menghadiri pernikahan Yohan & Fifi pada 14 November 2025">
+    <meta property="og:image" content="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(2).jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://website-undangan-anda.com/">
+    <meta property="twitter:title" content="Undangan Pernikahan Yohan & Fifi">
+    <meta property="twitter:description" content="Kami mengundang Anda untuk menghadiri pernikahan Yohan & Fifi pada 14 November 2025">
+    <meta property="twitter:image" content="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(2).jpg">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        /* Reset dan Base Styles */
+        * {
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            width: 100vw;
+        }
+        
+        body {
+            font-family: 'Josefin Sans', sans-serif;
+            padding: 0;
+            margin: 0;
+            width: 100%;
+            overflow-x: hidden;
+            background-color: #faf7f5;
+            position: relative;
+        }
+
+        /* Background untuk isi undangan */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(15).jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            opacity: 0.3;
+            z-index: -1;
+        }
+        
+        /* Theme Variables */
+        :root {
+            --bs-light-rgb: 248, 249, 250;
+            --bs-dark-rgb: 33, 37, 41;
+            --bs-white-rgb: 255, 255, 255;
+            --bs-black-rgb: 0, 0, 0;
+            --primary: #a78b7e;
+            --secondary: #f5f0eb;
+            --accent: #8c7b6e;
+            --light: #faf7f5;
+            --dark: #5a4a42;
+            --gold: #b89f8c;
+            --shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        
+        /* Theme Styles */
+        html[data-bs-theme="dark"] {
+            --bs-body-bg: #121212;
+            --bs-body-color: #ffffff;
+        }
+        
+        html[data-bs-theme="light"] {
+            --bs-body-bg: #ffffff;
+            --bs-body-color: #212529;
+        }
+        
+        body {
+            background-color: transparent;
+            color: var(--bs-body-color);
+        }
+        
+        /* Custom Component Styles */
+        .font-esthetic {
+            font-family: 'Sacramento', cursive !important;
+        }
+        
+        .font-alex-brush {
+            font-family: 'Alex Brush', cursive !important;
+        }
+        
+        .img-center-crop {
+            width: 13rem;
+            height: 13rem;
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: cover;
+        }
+        
+        .bg-cover-home {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .bg-overlay-auto {
+            background-color: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(0.25rem);
+        }
+        
+        .bg-theme-auto {
+            background-color: rgba(0, 0, 0, 0.05);
+        }
+        
+        html[data-bs-theme="dark"] .bg-theme-auto {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        
+        .btn-outline-auto {
+            border: 1px solid #6c757d;
+            color: #6c757d;
+        }
+        
+        html[data-bs-theme="dark"] .btn-outline-auto {
+            border-color: #f8f9fa;
+            color: #f8f9fa;
+        }
+        
+        .btn-outline-auto:hover {
+            background-color: #6c757d;
+            color: white;
+        }
+        
+        html[data-bs-theme="dark"] .btn-outline-auto:hover {
+            background-color: #f8f9fa;
+            color: #121212;
+        }
+        
+        .loading-page {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1056;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: var(--bs-body-bg);
+            transition: opacity 0.5s ease;
+        }
+        
+        .cursor-pointer {
+            cursor: pointer;
+        }
+        
+        .svg-wrapper {
+            overflow: hidden;
+        }
+        
+        .no-gap-bottom {
+            margin-bottom: -0.75rem !important;
+        }
+        
+        /* Animations */
+        @keyframes scroll {
+            0% {
+                transform: translateY(1rem);
+                opacity: 0;
+            }
+            10% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(0);
+                opacity: 0;
+            }
+        }
+        
+        .mouse-animation > .scroll-animation {
+            width: 0.25rem;
+            height: 0.625rem;
+            animation: scroll 3s linear infinite;
+        }
+        
+        .mouse-animation {
+            height: 2rem;
+            box-sizing: content-box;
+        }
+        
+        @keyframes spin-icon {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        
+        .spin-button {
+            animation: spin-icon 5s linear infinite;
+        }
+        
+        .slide-desktop {
+            transform: scale(1);
+            transition: transform 10s linear;
+        }
+        
+        .slide-desktop-active {
+            transform: scale(1.15);
+        }
+        
+        /* Base Animation Classes */
+        .animate-on-scroll {
+            opacity: 0;
+            transition: all 0.8s ease-out;
+        }
+        
+        /* Home: Fade-in-up + zoom-in */
+        .home-fade-up-zoom {
+            transform: translateY(50px) scale(0.9);
+        }
+        
+        .home-fade-up-zoom.animated {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+        
+        /* Quote: Fade-in-left */
+        .quote-fade-left {
+            transform: translateX(-50px);
+        }
+        
+        .quote-fade-left.animated {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        /* Bride & Groom: Fade-in-right (Yohan) dan fade-in-left (Fifi) */
+        .bride-fade-right {
+            transform: translateX(50px);
+        }
+        
+        .bride-fade-left {
+            transform: translateX(-50px);
+        }
+        
+        .bride-fade-right.animated, .bride-fade-left.animated {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        /* Moment Bahagia: Fade-in-up bertahap */
+        .moment-fade-up {
+            transform: translateY(30px);
+        }
+        
+        .moment-fade-up.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Keluarga: Fade-in-down */
+        .family-fade-down {
+            transform: translateY(-30px);
+        }
+        
+        .family-fade-down.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Our Story: Fade-in-right per item */
+        .story-fade-right {
+            transform: translateX(50px);
+        }
+        
+        .story-fade-right.animated {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        /* Gallery: Zoom-in + fade (reveal effect) */
+        .gallery-zoom-fade {
+            transform: scale(0.8);
+        }
+        
+        .gallery-zoom-fade.animated {
+            opacity: 1;
+            transform: scale(1);
+        }
+        
+        /* Ucapan & Doa: Fade-in-left */
+        .wishes-fade-left {
+            transform: translateX(-50px);
+        }
+        
+        .wishes-fade-left.animated {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        /* Gift Section: Fade-in-up */
+        .gift-fade-up {
+            transform: translateY(30px);
+        }
+        
+        .gift-fade-up.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Closing Section: Fade-in-up */
+        .closing-fade-up {
+            transform: translateY(30px);
+        }
+        
+        .closing-fade-up.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Our Story Section Styles */
+        .story-timeline-photos {
+            margin-bottom: 3rem;
+        }
+        
+        /* Background Slideshow untuk Our Story */
+        .story-background-slideshow {
+            position: relative;
+            max-width: 800px;
+            height: 500px;
+            margin: 0 auto 3rem;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            background-color: #f8f9fa;
+        }
+        
+        .story-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 2s ease-in-out;
+            background-size: contain;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-color: #f8f9fa;
+        }
+        
+        .story-slide.active {
+            opacity: 1;
+        }
+        
+        .story-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+            color: white;
+            padding: 2rem 1.5rem 1.5rem;
+            text-align: left;
+        }
+        
+        .story-title {
+            font-family: 'Josefin Sans', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 0.25rem;
+            font-weight: 600;
+        }
+        
+        .story-date {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin: 0;
+        }
+        
+        /* Simple Story Timeline */
+        .simple-story-timeline {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .simple-story-timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 30px;
+            width: 2px;
+            background: var(--gold);
+            z-index: 1;
+        }
+        
+        .story-item {
+            display: flex;
+            margin-bottom: 2.5rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .story-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.25rem;
+            margin-right: 2rem;
+            flex-shrink: 0;
+            z-index: 2;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .story-content {
+            flex: 1;
+            text-align: left;
+            padding-top: 0.5rem;
+        }
+        
+        .story-step-title {
+            font-family: 'Josefin Sans', sans-serif;
+            font-size: 1.25rem;
+            margin-bottom: 0.25rem;
+            color: var(--dark);
+            font-weight: 600;
+        }
+        
+        html[data-bs-theme="dark"] .story-step-title {
+            color: white;
+        }
+        
+        .story-step-date {
+            color: var(--gold);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+        
+        .story-step-desc {
+            color: var(--bs-body-color);
+            line-height: 1.6;
+            margin: 0;
+        }
+        
+        /* Gallery Styles - Foto utuh tanpa terpotong */
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 0 15px;
+        }
+        
+        .gallery-item {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            background-color: rgba(255, 255, 255, 0.7);
+            height: auto;
+            aspect-ratio: 3/4;
+        }
+        
+        .gallery-image {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .gallery-item:hover .gallery-image {
+            transform: scale(1.05);
+        }
+        
+        /* Form Styles */
+        .wish-form {
+            background: rgba(255, 255, 255, 0.6);
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(5px);
+        }
+        
+        html[data-bs-theme="dark"] .wish-form {
+            background: rgba(0, 0, 0, 0.5);
+            color: #fff;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 500;
+            color: var(--bs-body-color);
+        }
+        
+        .form-input, .form-textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid rgba(0, 0, 0, 0.3);
+            border-radius: 5px;
+            font-family: 'Josefin Sans', sans-serif;
+            transition: border-color 0.3s ease;
+            background: rgba(255, 255, 255, 0.9);
+            color: var(--bs-body-color);
+        }
+        
+        html[data-bs-theme="dark"] .form-input,
+        html[data-bs-theme="dark"] .form-textarea {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+        
+        .form-input::placeholder, .form-textarea::placeholder {
+            color: #6c757d;
+        }
+        
+        .form-input:focus, .form-textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+        
+        .form-textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        .submit-btn {
+            background: var(--gold);
+            color: white;
+            border: none;
+            border-radius: 0;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: block;
+            margin: 0 auto;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 10px 20px;
+        }
+        
+        .submit-btn:hover {
+            background: var(--dark);
+            transform: translateY(-2px);
+        }
+        
+        .wish-item {
+            background: rgba(255, 255, 255, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            transition: transform 0.3s ease;
+            border-left: 3px solid var(--gold);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(5px);
+        }
+        
+        html[data-bs-theme="dark"] .wish-item {
+            background: rgba(0, 0, 0, 0.5);
+            color: #fff;
+        }
+        
+        .wish-item:hover {
+            transform: translateY(-3px);
+        }
+        
+        .wish-author {
+            font-weight: 600;
+            color: var(--bs-body-color);
+            margin-bottom: 10px;
+        }
+        
+        .wish-message {
+            color: var(--bs-body-color);
+            font-style: italic;
+            line-height: 1.6;
+        }
+        
+        .wish-time {
+            color: #6c757d;
+            margin-top: 15px;
+            text-align: right;
+        }
+        
+        /* Gift Section Styles */
+        .gift-card {
+            background: rgba(255, 255, 255, 0.6);
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(5px);
+        }
+        
+        html[data-bs-theme="dark"] .gift-card {
+            background: rgba(0, 0, 0, 0.5);
+            color: #fff;
+        }
+        
+        .bank-account {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+            border-radius: 5px;
+            background: rgba(255, 255, 255, 0.8);
+        }
+        
+        html[data-bs-theme="dark"] .bank-account {
+            background: rgba(0, 0, 0, 0.5);
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        .bank-account:hover {
+            transform: translateX(5px);
+        }
+        
+        .bank-logo {
+            width: 50px;
+            height: 50px;
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-weight: bold;
+            color: var(--bs-body-color);
+        }
+        
+        .bank-details {
+            text-align: left;
+            flex: 1;
+        }
+        
+        .bank-name {
+            font-weight: 600;
+            color: var(--bs-body-color);
+            margin-bottom: 5px;
+        }
+        
+        .account-number {
+            font-weight: 700;
+            color: var(--bs-body-color);
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+        
+        .account-name {
+            color: #6c757d;
+        }
+        
+        .copy-btn {
+            background: var(--gold);
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 0;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            -webkit-tap-highlight-color: transparent;
+            touch-action: manipulation;
+            min-height: 44px;
+            min-width: 60px;
+        }
+        
+        .copy-btn:hover {
+            background: var(--dark);
+        }
+        
+        .copy-btn:active {
+            transform: scale(0.98);
+        }
+        
+        .copy-btn.copied {
+            background: #28a745;
+        }
+
+        /* Family Section */
+        .family-section {
+            margin-top: 30px;
+        }
+        
+        .family-card {
+            background: rgba(255, 255, 255, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            text-align: left;
+            backdrop-filter: blur(5px);
+        }
+        
+        html[data-bs-theme="dark"] .family-card {
+            background: rgba(0, 0, 0, 0.5);
+            color: #fff;
+        }
+        
+        .family-title {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+            font-weight: 600;
+            border-bottom: 1px solid var(--gold);
+            padding-bottom: 5px;
+        }
+        
+        html[data-bs-theme="dark"] .family-title {
+            color: white;
+        }
+        
+        .family-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        
+        .family-list li {
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .family-list li:before {
+            content: "•";
+            color: var(--gold);
+            position: absolute;
+            left: 0;
+        }
+        
+        /* QR Code */
+        .qr-code {
+            max-width: 200px;
+            margin: 20px auto;
+            display: block;
+        }
+        
+        /* Quote Section */
+        .quote-section {
+            background: rgba(255, 255, 255, 0.6);
+            padding: 40px 30px;
+            border-radius: 10px;
+            margin: 40px 0;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border-left: 4px solid var(--gold);
+            backdrop-filter: blur(5px);
+        }
+        
+        html[data-bs-theme="dark"] .quote-section {
+            background: rgba(0, 0, 0, 0.5);
+            color: #fff;
+        }
+        
+        .quote-text {
+            font-family: 'Sacramento', cursive;
+            font-size: 2rem;
+            color: var(--dark);
+            line-height: 1.4;
+            margin-bottom: 15px;
+        }
+        
+        html[data-bs-theme="dark"] .quote-text {
+            color: white;
+        }
+        
+        .quote-verse {
+            font-style: italic;
+            color: var(--gold);
+            font-size: 1rem;
+        }
+        
+        /* Guest Name Display */
+        .guest-name-display {
+            font-size: 1.2rem;
+            color: white;
+            margin-bottom: 15px;
+            padding: 10px 20px;
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+            display: inline-block;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .story-background-slideshow {
+                height: 400px;
+            }
+            
+            .story-overlay {
+                padding: 1.5rem 1rem 1rem;
+            }
+            
+            .story-title {
+                font-size: 1.25rem;
+            }
+            
+            .simple-story-timeline::before {
+                left: 25px;
+            }
+            
+            .story-icon {
+                width: 50px;
+                height: 50px;
+                margin-right: 1.5rem;
+                font-size: 1rem;
+            }
+            
+            .story-step-title {
+                font-size: 1.1rem;
+            }
+            
+            /* Galeri responsif */
+            .gallery-container {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+                gap: 15px;
+            }
+            
+            /* Quote responsif */
+            .quote-text {
+                font-size: 1.7rem;
+            }
+            
+            /* Guest name responsive */
+            .guest-name-display {
+                font-size: 1rem;
+                padding: 8px 16px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .story-background-slideshow {
+                height: 300px;
+            }
+            
+            .story-overlay {
+                padding: 1rem 0.75rem 0.75rem;
+            }
+            
+            .story-title {
+                font-size: 1.1rem;
+            }
+            
+            .simple-story-timeline::before {
+                left: 20px;
+            }
+            
+            .story-icon {
+                width: 40px;
+                height: 40px;
+                margin-right: 1rem;
+                font-size: 0.9rem;
+            }
+            
+            .story-step-title {
+                font-size: 1rem;
+            }
+            
+            .story-step-desc {
+                font-size: 0.9rem;
+            }
+            
+            /* Galeri responsif */
+            .gallery-container {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+                gap: 10px;
+            }
+            
+            /* Quote responsif */
+            .quote-text {
+                font-size: 1.5rem;
+            }
+            
+            /* Guest name responsive */
+            .guest-name-display {
+                font-size: 0.9rem;
+                padding: 6px 12px;
+            }
+        }
+        
+        /* Tombol Musik yang Responsif */
+        .music-toggle {
+            position: fixed;
+            top: 10px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.8);
+            color: var(--text-dark);
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 100;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .music-toggle.show {
+            display: flex;
+        }
+        
+        .music-toggle:hover {
+            transform: scale(1.1);
+            background: rgba(255, 255, 255, 1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .music-toggle.playing {
+            background: var(--gold);
+        }
+        
+        .music-toggle.playing i {
+            color: white;
+        }
+        
+        /* Animasi gelombang suara */
+        .music-toggle .sound-wave {
+            display: none;
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 0, 0, 0.5);
+            animation: pulse 1.5s infinite;
+        }
+        
+        .music-toggle.playing .sound-wave {
+            display: block;
+        }
+        
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: scale(1.3);
+                opacity: 0;
+            }
+        }
+        
+        /* Responsive music button */
+        @media (max-width: 768px) {
+            .music-toggle {
+                width: 40px;
+                height: 40px;
+                top: 10px;
+                right: 10px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .music-toggle {
+                width: 35px;
+                height: 35px;
+                top: 8px;
+                right: 8px;
+            }
+        }
+
+        /* Welcome page dengan background full */
+        .welcome-background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(2).jpg');
+            background-size: cover;
+            background-position: center;
+            z-index: -1;
+        }
+
+        .welcome-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        /* Loading spinner untuk tombol submit */
+        .submit-loading {
+            display: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #ffffff;
+            border-radius: 50%;
+            border-top-color: transparent;
+            animation: spin 1s ease-in-out infinite;
+            margin-right: 8px;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Root Invitation - Awalnya tersembunyi -->
+    <div class="row m-0 p-0" id="root" style="opacity: 0; transition: opacity 0.5s ease;">
+        <!-- Desktop mode -->
+        <div class="sticky-top vh-100 d-none d-sm-block col-sm-5 col-md-6 col-lg-7 col-xl-8 col-xxl-9 overflow-y-hidden m-0 p-0">
+            <div class="position-relative bg-white-black d-flex justify-content-center align-items-center vh-100">
+                <div class="d-flex position-absolute w-100 h-100">
+                    <div class="position-relative overflow-hidden vw-100">
+                        <div class="position-absolute h-100 w-100 slide-desktop" style="opacity: 1;">
+                            <img src="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(2).jpg" alt="bg" class="bg-cover-home" style="mask-image: none; opacity: 30%;">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center p-4 bg-overlay-auto rounded-5">
+                    <h2 class="font-alex-brush mb-4" style="font-size: 2rem; color: white;">Yohan &amp; Fifi</h2>
+                    <p class="m-0" style="font-size: 1rem; color: white;">14 November 2025</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Smartphone mode -->
+        <div class="col-sm-7 col-md-6 col-lg-5 col-xl-4 col-xxl-3 m-0 p-0 position-relative">
+            <!-- Main Content -->
+            <main data-bs-spy="scroll" data-bs-target="#navbar-menu" data-bs-root-margin="25% 0% 0% 0%" data-bs-smooth-scroll="true" tabindex="0">
+
+                <!-- Home Section -->
+                <section id="home" class="position-relative overflow-hidden p-0 m-0" style="min-height: 100vh;">
+                    <div class="position-relative text-center d-flex flex-column justify-content-center" style="min-height: 100vh;">
+                        <h1 class="font-esthetic pt-5 pb-4 fw-medium animate-on-scroll home-fade-up-zoom" style="font-size: 2.25rem;">Undangan Pernikahan</h1>
+
+                        <img src="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(2).jpg" alt="couple" class="img-center-crop rounded-circle border border-3 border-light shadow my-4 mx-auto cursor-pointer animate-on-scroll home-fade-up-zoom">
+
+                        <h2 class="font-alex-brush my-4 animate-on-scroll home-fade-up-zoom" style="font-size: 2.25rem;">Yohan &amp; Fifi</h2>
+                        <p class="my-2 animate-on-scroll home-fade-up-zoom" style="font-size: 1.25rem;">Jumat, 14 November 2025</p>
+
+                        <!-- Display Guest Name in Main Content -->
+                        <div id="mainGuestName" class="guest-name-display animate-on-scroll home-fade-up-zoom" style="display: none;"></div>
+
+                        <button class="btn btn-outline-auto btn-sm shadow rounded-pill px-3 py-1 mx-auto animate-on-scroll home-fade-up-zoom" style="font-size: 0.825rem;" onclick="saveToCalendar()">
+                            <i class="fa-solid fa-calendar-check me-2"></i>Save Google Calendar
+                        </button>
+
+                        <div class="d-flex justify-content-center align-items-center mt-4 mb-2 animate-on-scroll home-fade-up-zoom">
+                            <div class="mouse-animation border border-secondary border-2 rounded-5 px-2 py-1 opacity-50">
+                                <div class="scroll-animation rounded-4 bg-secondary"></div>
+                            </div>
+                        </div>
+
+                        <p class="pb-4 m-0 text-secondary animate-on-scroll home-fade-up-zoom" style="font-size: 0.825rem;">Scroll Down</p>
+                    </div>
+                </section>
+
+                <!-- Wave Separator -->
+                <div class="svg-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" class="color-theme-svg no-gap-bottom">
+                        <path fill="currentColor" fill-opacity="1" d="M0,160L48,144C96,128,192,96,288,106.7C384,117,480,171,576,165.3C672,160,768,96,864,96C960,96,1056,160,1152,154.7C1248,149,1344,75,1392,37.3L1440,0L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+                    </svg>
+                </div>
+
+                <!-- Quote Section -->
+                <section class="py-5">
+                    <div class="container">
+                        <div class="quote-section animate-on-scroll quote-fade-left">
+                            <div class="quote-text">"Dan di atas semuanya itu : kenakanlah kasih, sebagai pengikat yang mempersatukan dan menyempurnakan"</div>
+                            <div class="quote-verse">Kolose 3:14</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Bride Section -->
+                <section class="text-center py-5" id="bride">
+                    <h2 class="font-esthetic py-4 m-0 animate-on-scroll home-fade-up-zoom" style="font-size: 2rem;">Salam Sejahtera</h2>
+                    <p class="pb-4 px-2 m-0 animate-on-scroll home-fade-up-zoom" style="font-size: 0.95rem;">Tanpa mengurangi rasa hormat, kami mengundang Anda untuk berkenan menghadiri acara pernikahan kami:</p>
+
+                    <div class="overflow-x-hidden pb-4">
+                        <div class="position-relative">
+                            <div class="pb-1">
+                                <img src="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(27).jpg" alt="groom" class="img-center-crop rounded-circle border border-3 border-light shadow my-4 mx-auto cursor-pointer animate-on-scroll bride-fade-right">
+                                <h2 class="font-esthetic m-0 animate-on-scroll bride-fade-right" style="font-size: 2.125rem;">Mikael Yohanes Sale (Yohan)</h2>
+                                <p class="mt-3 mb-1 animate-on-scroll bride-fade-right" style="font-size: 1.25rem;">Putra kedua</p>
+                                <p class="mb-0 animate-on-scroll bride-fade-right" style="font-size: 0.95rem;">Bapak Martinus Gado</p>
+                                <p class="mb-0 animate-on-scroll bride-fade-right" style="font-size: 0.95rem;">dan</p>
+                                <p class="mb-0 animate-on-scroll bride-fade-right" style="font-size: 0.95rem;">Mama Wilibroda Wea</p>
+                            </div>
+                        </div>
+
+                        <h2 class="font-esthetic mt-4 animate-on-scroll home-fade-up-zoom" style="font-size: 4.5rem;">&amp;</h2>
+
+                        <div class="position-relative">
+                            <div class="pb-1">
+                                <img src="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(26).jpg" alt="bride" class="img-center-crop rounded-circle border border-3 border-light shadow my-4 mx-auto cursor-pointer animate-on-scroll bride-fade-left">
+                                <h2 class="font-esthetic m-0 animate-on-scroll bride-fade-left" style="font-size: 2.125rem;">Grasiana Stefani Panga (Fifi)</h2>
+                                <p class="mt-3 mb-1 animate-on-scroll bride-fade-left" style="font-size: 1.25rem;">Putri pertama</p>
+                                <p class="mb-0 animate-on-scroll bride-fade-left" style="font-size: 0.95rem;">Bapak Yoseph Djago</p>
+                                <p class="mb-0 animate-on-scroll bride-fade-left" style="font-size: 0.95rem;">dan</p>
+                                <p class="mb-0 animate-on-scroll bride-fade-left" style="font-size: 0.95rem;">Mama Sri Wiyani</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Wave Separator -->
+                <div class="svg-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" class="color-theme-svg no-gap-bottom">
+                        <path fill="currentColor" fill-opacity="1" d="M0,192L40,181.3C80,171,160,149,240,149.3C320,149,400,171,480,165.3C560,160,640,128,720,128C800,128,880,160,960,186.7C1040,213,1120,235,1200,218.7C1280,203,1360,149,1400,122.7L1440,96L1440,0L1400,0C1360,0,1280,0,1200,0C1120,0,1040,0,960,0C880,0,800,0,720,0C640,0,560,0,480,0C400,0,320,0,240,0C160,0,80,0,40,0L0,0Z"></path>
+                    </svg>
+                </div>
+
+                <!-- Wedding Date Section -->
+                <section class="py-5" id="wedding-date">
+                    <div class="container text-center">
+                        <h2 class="font-esthetic py-4 m-0 animate-on-scroll moment-fade-up" style="font-size: 2.25rem;">Moment Bahagia</h2>
+
+                        <div class="border rounded-pill shadow py-2 px-4 mt-2 mb-4 animate-on-scroll moment-fade-up">
+                            <div class="row justify-content-center">
+                                <div class="col-3 p-1">
+                                    <p class="d-inline m-0 p-0" style="font-size: 1.25rem;" id="day">0</p><small class="ms-1 me-0 my-0 p-0 d-inline">Hari</small>
+                                </div>
+                                <div class="col-3 p-1">
+                                    <p class="d-inline m-0 p-0" style="font-size: 1.25rem;" id="hour">0</p><small class="ms-1 me-0 my-0 p-0 d-inline">Jam</small>
+                                </div>
+                                <div class="col-3 p-1">
+                                    <p class="d-inline m-0 p-0" style="font-size: 1.25rem;" id="minute">0</p><small class="ms-1 me-0 my-0 p-0 d-inline">Menit</small>
+                                </div>
+                                <div class="col-3 p-1">
+                                    <p class="d-inline m-0 p-0" style="font-size: 1.25rem;" id="second">0</p><small class="ms-1 me-0 my-0 p-0 d-inline">Detik</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="py-2 m-0 animate-on-scroll moment-fade-up" style="font-size: 0.95rem;">Dengan penuh sukacita dan rasa syukur, kami akan menyelenggarakan acara:</p>
+
+                        <div class="overflow-x-hidden">
+                            <div class="py-2 animate-on-scroll moment-fade-up">
+                                <h2 class="font-esthetic m-0 py-2" style="font-size: 2rem;">Pemberkatan Nikah</h2>
+                                <p style="font-size: 0.95rem;">Pukul 09.00 WITA</p>
+                                <p style="font-size: 0.95rem;">Gereja St. Yosef Bajawa</p>
+                                <p style="font-size: 0.95rem;"><em>Dresscode: Formal</em></p>
+                            </div>
+
+                            <div class="py-2 animate-on-scroll moment-fade-up">
+                                <h2 class="font-esthetic m-0 py-2" style="font-size: 2rem;">Resepsi Pernikahan</h2>
+                                <p style="font-size: 0.95rem;">Sesi 1 : Pukul 13.00-17.00 WITA</p>
+                                <p style="font-size: 0.95rem;">Sesi 2: Pukul 19.00 WITA-selesai</p>
+                                <p style="font-size: 0.95rem;">Auditorium John-Thom Bajawa</p>
+                                <p style="font-size: 0.95rem;"><em>Dresscode: Formal</em></p>
+                            </div>
+                        </div>
+
+                        <div class="py-2 animate-on-scroll moment-fade-up">
+                            <a href="https://maps.app.goo.gl/77sGnrD5GvxJBrWD6" target="_blank" class="btn btn-outline-auto btn-sm rounded-pill shadow mb-2 px-3"><i class="fa-solid fa-map-location-dot me-2"></i>Lihat Google Maps</a>
+                            <img src="https://github.com/Undangan-arch/tema4/blob/main/Untitled-1.png?raw=true" alt="QR Code Lokasi" class="qr-code">
+                            <small class="d-block my-1">Auditorium John-Thom Bajawa</small>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Family Section -->
+                <section class="py-5" id="family">
+                    <div class="container text-center">
+                        <h2 class="font-esthetic py-4 m-0 animate-on-scroll family-fade-down" style="font-size: 2.25rem;">Turut Mengundang</h2>
+                        
+                        <div class="row family-section">
+                            <div class="col-md-6 mb-4">
+                                <div class="family-card animate-on-scroll family-fade-down">
+                                    <h3 class="family-title">Keluarga Mempelai Pria</h3>
+                                    <ul class="family-list">
+                                        <li>Keluarga Besar Tao Gado</li>
+                                        <li>Keluarga Besar Kosmas Meko Pauleka</li>
+                                        <li>Keluarga Besar Dinas Peternakan Kab. Nagekeo</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="family-card animate-on-scroll family-fade-down">
+                                    <h3 class="family-title">Keluarga Mempelai Wanita</h3>
+                                    <ul class="family-list">
+                                        <li>Keluarga Besar Lagho Jawa</li>
+                                        <li>Keluarga Besar Suku Pajowolo Pajomala</li>
+                                        <li>Keluarga Besar UPTD Puskesmas Jawakisa Aesesa Selatan</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Our Story Section -->
+                <section class="py-5" id="our-story">
+                    <div class="container text-center">
+                        <h2 class="font-esthetic py-4 m-0 animate-on-scroll story-fade-right" style="font-size: 2.25rem;">Our Story</h2>
+                        
+                        <!-- Background Slideshow -->
+                        <div class="story-background-slideshow animate-on-scroll story-fade-right">
+                            <div class="story-slide active" style="background-image: url('https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(5).jpg');"></div>
+                            <div class="story-slide" style="background-image: url('https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(6)%20(1).jpg');"></div>
+                            <div class="story-slide" style="background-image: url('https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(30).jpg');"></div>
+                            <div class="story-slide" style="background-image: url('https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(31).jpg');"></div>
+                        </div>
+                        
+                        <!-- Simple Story Timeline -->
+                        <div class="simple-story-timeline">
+                            <div class="story-item animate-on-scroll story-fade-right">
+                                <div class="story-icon">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <div class="story-content">
+                                    <h3 class="story-step-title">PERTEMUAN</h3>
+                                    <p class="story-step-desc">Kami percaya, setiap pertemuan adalah bagian dari takdir. Melalui perantara teman maupun keluarga, kami dipertemukan. Siapa sangka, perkenalan sederhana itu menjadi awal dari kisah cinta kami</p>
+                                </div>
+                            </div>
+                            
+                            <div class="story-item animate-on-scroll story-fade-right">
+                                <div class="story-icon">
+                                    <i class="fas fa-coffee"></i>
+                                </div>
+                                <div class="story-content">
+                                    <h3 class="story-step-title">PENDEKATAN</h3>
+                                    <p class="story-step-desc">Seiring waktu, obrolan ringan tumbuh menjadi cerita panjang yang hangat. Perlahan, perasaan itu semakin meyakinkan kami bahwa satu sama lain adalah jawaban dari doa-doa yang dipanjatkan</p>
+                                </div>
+                            </div>
+                            
+                            <div class="story-item animate-on-scroll story-fade-right">
+                                <div class="story-icon">
+                                    <i class="fas fa-ring"></i>
+                                </div>
+                                <div class="story-content">
+                                    <h3 class="story-step-title">LAMARAN</h3>
+                                    <p class="story-step-desc">Atas izin Tuhan, niat baik kami akhirnya berlanjut pada sebuah acara lamaran yang penuh doa dan kebahagiaan</p>
+                                </div>
+                            </div>
+                            
+                            <div class="story-item animate-on-scroll story-fade-right">
+                                <div class="story-icon">
+                                    <i class="fas fa-church"></i>
+                                </div>
+                                <div class="story-content">
+                                    <h3 class="story-step-title">MENUJU PERNIKAHAN</h3>
+                                    <p class="story-step-desc">Pada 14 November 2025, kami akan mengikrarkan janji suci pernikahan. Percayalah, bukan karena bertemu lalu berjodoh, melainkan berjodolah maka kami dipertemukan</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Gallery Section -->
+                <section class="py-5" id="gallery">
+                    <div class="container text-center">
+                        <h2 class="font-esthetic py-4 m-0 animate-on-scroll gallery-zoom-fade" style="font-size: 2.25rem;">Galeri Kami</h2>
+                        <div class="gallery-container">
+                            <div class="gallery-item animate-on-scroll gallery-zoom-fade">
+                                <img src="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(12).jpg" alt="Prewedding 1" class="gallery-image">
+                            </div>
+                            <div class="gallery-item animate-on-scroll gallery-zoom-fade">
+                                <img src="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(29)%20(1).jpg" alt="Prewedding 2" class="gallery-image">
+                            </div>
+                            <div class="gallery-item animate-on-scroll gallery-zoom-fade">
+                                <img src="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(33)%20(1).jpg" alt="Prewedding 3" class="gallery-image">
+                            </div>
+                            <div class="gallery-item animate-on-scroll gallery-zoom-fade">
+                                <img src="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(8)%20(1).jpg" alt="Prewedding 4" class="gallery-image">
+                            </div>
+                            <div class="gallery-item animate-on-scroll gallery-zoom-fade">
+                                <img src="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(28)%20(1).jpg" alt="Prewedding 5" class="gallery-image">
+                            </div>
+                            <div class="gallery-item animate-on-scroll gallery-zoom-fade">
+                                <img src="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(3).jpg" alt="Prewedding 6" class="gallery-image">
+                            </div>
+                            <div class="gallery-item animate-on-scroll gallery-zoom-fade">
+                                <img src="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(25)%20(1).jpg" alt="Prewedding 7" class="gallery-image">
+                            </div>
+                            <div class="gallery-item animate-on-scroll gallery-zoom-fade">
+                                <img src="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/STUDIO%20PREWED%20(4)%20(1)%20(1).jpg" alt="Prewedding 8" class="gallery-image">
+                            </div>
+                            <div class="gallery-item animate-on-scroll gallery-zoom-fade">
+                                <img src="https://raw.githubusercontent.com/Undangan-arch/tema4/refs/heads/main/WhatsApp%20Image%202025-10-19%20at%2019.10.54_8b48dc46.jpg" alt="Prewedding 8" class="gallery-image">
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Wishes Section dengan Firebase -->
+                <section class="py-5" id="wishes">
+                    <div class="container text-center">
+                        <h2 class="font-esthetic py-4 m-0 animate-on-scroll wishes-fade-left" style="font-size: 2.25rem;">Ucapan & Doa</h2>
+                        <div class="wish-form animate-on-scroll wishes-fade-left">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Nama</label>
+                                <input type="text" id="name" class="form-input" placeholder="Masukkan nama Anda">
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">Ucapan & Doa</label>
+                                <textarea id="message" class="form-textarea" placeholder="Tuliskan ucapan dan doa untuk kami"></textarea>
+                            </div>
+                            <button class="submit-btn" id="submitWish">
+                                <span class="submit-loading" id="submitLoading"></span>
+                                <span id="submitText">Kirim Ucapan</span>
+                            </button>
+                        </div>
+                        
+                        <div class="wishes-list" id="wishesList">
+                            <div class="wish-item animate-on-scroll wishes-fade-left">
+                                <div class="wish-author">Sedang memuat ucapan...</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Gift Section -->
+                <section class="py-5" id="gift">
+                    <div class="container text-center">
+                        <h2 class="font-esthetic py-4 m-0 animate-on-scroll gift-fade-up" style="font-size: 2.25rem;">Kirim Hadiah</h2>
+                        <div class="gift-card animate-on-scroll gift-fade-up">
+                            <div class="gift-icon">
+                                <i class="fas fa-gift fa-2x"></i>
+                            </div>
+                            <p class="gift-text">Kehadiran dan doa Anda adalah hadiah terbaik bagi kami. Namun jika Anda ingin memberikan tanda kasih, kami dengan senang hati menerimanya.</p>
+                            <button class="gift-btn btn btn-outline-auto" id="showBankAccounts">Rekening Bank</button>
+                        </div>
+                        
+                        <div class="bank-accounts mt-4" id="bankAccounts" style="display: none;">
+                            <div class="bank-account animate-on-scroll gift-fade-up">
+                                <div class="bank-logo">BRI</div>
+                                <div class="bank-details">
+                                    <div class="bank-name">Bank Rakyat Indonesia (BRI)</div>
+                                    <div class="account-number">462501005374533</div>
+                                    <div class="account-name">Grasiana Stefani Panga</div>
+                                </div>
+                                <button class="copy-btn" data-account="462501005374533">Salin</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- End Of Invitation -->
+                <section class="py-5">
+                    <div class="container text-center">
+                        <p class="pb-2 pt-4 animate-on-scroll closing-fade-up" style="font-size: 0.95rem;">Terima kasih atas perhatian dan doa restu Anda, yang menjadi kebahagiaan serta kehormatan besar bagi kami.</p>
+
+                        <h2 class="font-esthetic animate-on-scroll closing-fade-up" style="font-size: 2rem;">Salam Sejahtera</h2>
+
+                        <hr class="my-3">
+
+                        <div class="row align-items-center justify-content-between flex-column pb-3">
+                            <div class="col-auto animate-on-scroll closing-fade-up">
+                                <small>Build with <i class="fa-solid fa-heart mx-1"></i> Yohan & Fifi</small>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Navbar Bottom -->
+            <nav class="navbar navbar-expand sticky-bottom rounded-top-4 border-top p-0" id="navbar-menu">
+                <ul class="navbar-nav nav-justified w-100 align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">
+                            <i class="fa-solid fa-house"></i>
+                            <span class="d-block" style="font-size: 0.7rem;">Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#bride">
+                            <i class="fa-solid fa-user-group"></i>
+                            <span class="d-block" style="font-size: 0.7rem;">Mempelai</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#wedding-date">
+                            <i class="fa-solid fa-calendar-check"></i>
+                            <span class="d-block" style="font-size: 0.7rem;">Tanggal</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#family">
+                            <i class="fa-solid fa-users"></i>
+                            <span class="d-block" style="font-size: 0.7rem;">Keluarga</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#our-story">
+                            <i class="fa-solid fa-heart"></i>
+                            <span class="d-block" style="font-size: 0.7rem;">Cerita</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">
+                            <i class="fa-solid fa-images"></i>
+                            <span class="d-block" style="font-size: 0.7rem;">Galeri</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#wishes">
+                            <i class="fa-solid fa-comment-dots"></i>
+                            <span class="d-block" style="font-size: 0.7rem;">Ucapan</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Welcome Page - Ditampilkan pertama kali -->
+    <div class="loading-page" id="welcome" style="background-color: transparent;">
+        <div class="welcome-background"></div>
+        <div class="welcome-overlay">
+            <div class="d-flex flex-column text-center">
+                <h2 class="font-esthetic mb-4 animate-on-scroll home-fade-up-zoom" style="font-size: 2.25rem; color: white;">The Wedding Of</h2>
+
+                <h2 class="font-alex-brush mb-4 animate-on-scroll home-fade-up-zoom" style="font-size: 2.25rem; color: white;">Yohan &amp; Fifi</h2>
+                
+                <!-- Display Guest Name in Welcome Page -->
+                <div id="welcomeGuestName">
+                    <p class="mb-3 animate-on-scroll home-fade-up-zoom" style="font-size: 1rem; color: white;">Kepada Yth Bapak/Ibu/Saudara/i</p>
+                </div>
+
+                <button type="button" class="btn btn-light shadow rounded-4 mt-3 mx-auto animate-on-scroll home-fade-up-zoom" onclick="openInvitation()"><i class="fa-solid fa-envelope-open fa-bounce me-2"></i>Open Invitation</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tombol Musik -->
+    <div class="music-toggle" id="musicToggle">
+        <div class="sound-wave"></div>
+        <i class="fas fa-volume-up"></i>
+    </div>
+
+    <!-- Button Group -->
+    <div class="d-flex position-fixed flex-column" style="bottom: 10vh; right: 2vh; z-index: 1030;">
+        <!-- Theme Button -->
+        <button type="button" id="button-theme" class="btn bg-light-dark border btn-sm rounded-circle d-none btn-transparent shadow-sm mt-3" aria-label="Change theme" onclick="toggleTheme()">
+            <i class="fa-solid fa-circle-half-stroke"></i>
+        </button>
+    </div>
+
+    <!-- Audio untuk musik -->
+    <audio id="weddingMusic" loop>
+        <source src="https://github.com/Undangan-arch/tema4/raw/refs/heads/main/Forever%20Starts%20Today%20%20Emotional%20Romantic%20Wedding%20Love%20Ballad.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Bootstrap & jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Firebase SDK -->
+    <script type="module">
+        // Import Firebase functions
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+        import { getDatabase, ref, push, onValue } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js";
+
+        // Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyA7ov2Oy2nTrygrwlSxevTTLOO3CQp1Gy0",
+            authDomain: "undangan-digital-e8182.firebaseapp.com",
+            databaseURL: "https://undangan-digital-e8182-default-rtdb.firebaseio.com",
+            projectId: "undangan-digital-e8182",
+            storageBucket: "undangan-digital-e8182.firebasestorage.app",
+            messagingSenderId: "751584444577",
+            appId: "1:751584444577:web:477931bf234026d0d9f0e0",
+            measurementId: "G-3CZTBREST7"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const database = getDatabase(app);
+
+        // Referensi ke database untuk menyimpan dan mengambil pesan
+        const wishesRef = ref(database, 'wedding_wishes');
+        
+        // Fungsi untuk mengirim pesan ke Firebase
+        function submitWish(name, message) {
+            // Validasi input
+            if (!name.trim()) {
+                alert('Nama harus diisi');
+                return false;
+            }
+            
+            if (!message.trim()) {
+                alert('Pesan harus diisi');
+                return false;
+            }
+            
+            // Tampilkan loading state
+            const submitBtn = document.getElementById('submitWish');
+            const submitText = document.getElementById('submitText');
+            const submitLoading = document.getElementById('submitLoading');
+            
+            submitText.style.display = 'none';
+            submitLoading.style.display = 'inline-block';
+            submitBtn.disabled = true;
+            
+            // Buat data pesan
+            const wishData = {
+                name: name.trim(),
+                message: message.trim(),
+                timestamp: new Date().toISOString(),
+                date: new Date().toLocaleDateString('id-ID'),
+                time: new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })
+            };
+            
+            console.log('Mengirim pesan:', wishData);
+            
+            // Kirim ke Firebase
+            push(wishesRef, wishData)
+                .then(() => {
+                    console.log('Pesan berhasil dikirim');
+                    // Reset form
+                    document.getElementById('name').value = '';
+                    document.getElementById('message').value = '';
+                    
+                    // Tampilkan alert sukses
+                    alert('Pesan Anda telah terkirim. Terima kasih!');
+                    return true;
+                })
+                .catch((error) => {
+                    console.error('Error mengirim pesan:', error);
+                    alert('Terjadi kesalahan saat mengirim pesan. Silakan coba lagi.');
+                    return false;
+                })
+                .finally(() => {
+                    // Kembalikan tombol ke keadaan normal
+                    submitText.style.display = 'inline';
+                    submitLoading.style.display = 'none';
+                    submitBtn.disabled = false;
+                });
+                
+            return true;
+        }
+        
+        // Fungsi untuk memuat pesan dari Firebase
+        function loadWishes() {
+            console.log('Memuat pesan dari Firebase...');
+            
+            onValue(wishesRef, (snapshot) => {
+                const wishesList = document.getElementById('wishesList');
+                
+                if (snapshot.exists()) {
+                    const wishes = snapshot.val();
+                    const wishesArray = [];
+                    
+                    console.log('Data diterima:', wishes);
+                    
+                    // Konversi objek ke array
+                    for (const key in wishes) {
+                        wishesArray.push({
+                            id: key,
+                            ...wishes[key]
+                        });
+                    }
+                    
+                    // Urutkan berdasarkan timestamp (terbaru di atas)
+                    wishesArray.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+                    
+                    // Kosongkan daftar
+                    wishesList.innerHTML = '';
+                    
+                    // Tampilkan pesan
+                    wishesArray.forEach(wish => {
+                        const wishItem = document.createElement('div');
+                        wishItem.className = 'wish-item animate-on-scroll wishes-fade-left';
+                        wishItem.innerHTML = `
+                            <div class="wish-author">${wish.name}</div>
+                            <div class="wish-message">${wish.message}</div>
+                            <div class="wish-time">${wish.date} ${wish.time}</div>
+                        `;
+                        wishesList.appendChild(wishItem);
+                        
+                        // Trigger animasi untuk item baru
+                        setTimeout(() => {
+                            wishItem.classList.add('animated');
+                        }, 100);
+                    });
+                    
+                    console.log(`Berhasil memuat ${wishesArray.length} pesan`);
+                } else {
+                    wishesList.innerHTML = `
+                        <div class="wish-item animate-on-scroll wishes-fade-left">
+                            <div class="wish-message" style="text-align: center; color: var(--text-light);">
+                                Belum ada ucapan. Jadilah yang pertama mengucapkan!
+                            </div>
+                        </div>
+                    `;
+                    console.log('Belum ada pesan di database');
+                }
+            }, (error) => {
+                console.error('Error memuat pesan:', error);
+                const wishesList = document.getElementById('wishesList');
+                wishesList.innerHTML = `
+                    <div class="wish-item animate-on-scroll wishes-fade-left">
+                        <div class="wish-message" style="text-align: center; color: #e74c3c;">
+                            Gagal memuat ucapan. Pastikan koneksi internet stabil.
+                        </div>
+                    </div>
+                `;
+            });
+        }
+        
+        // Event listener untuk tombol kirim pesan
+        document.getElementById('submitWish').addEventListener('click', function() {
+            const name = document.getElementById('name').value;
+            const message = document.getElementById('message').value;
+            submitWish(name, message);
+        });
+        
+        // Event listener untuk form (bisa submit dengan Enter)
+        document.getElementById('message').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter' && e.ctrlKey) {
+                const name = document.getElementById('name').value;
+                const message = document.getElementById('message').value;
+                submitWish(name, message);
+            }
+        });
+        
+        // Muat pesan saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Halaman dimuat, memulai Firebase...');
+            loadWishes();
+        });
+    </script>
+
+    <script>
+        // Fungsi untuk membaca parameter URL
+        function getUrlParameter(name) {
+            name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');
+            var regex = new RegExp('[\\?&]' + name + '=([^&#]*)');
+            var results = regex.exec(location.search);
+            return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
+        }
+
+        // Fungsi untuk menampilkan nama tamu
+        function displayGuestName() {
+            const guestName = getUrlParameter('to');
+            
+            if (guestName) {
+                // Tampilkan di halaman welcome
+                const welcomeGuestName = document.getElementById('welcomeGuestName');
+                welcomeGuestName.innerHTML = `
+                    <div class="guest-name-display animate-on-scroll home-fade-up-zoom">
+                        Kepada Yth:<br><strong>${guestName}</strong>
+                    </div>
+                `;
+                
+                // Tampilkan di halaman utama
+                const mainGuestName = document.getElementById('mainGuestName');
+                mainGuestName.innerHTML = `
+                    <span>Kepada Yth: <strong>${guestName}</strong></span>
+                `;
+                mainGuestName.style.display = 'block';
+                
+                // Update title page dengan nama tamu
+                document.title = `Undangan Pernikahan Yohan & Fifi - Untuk ${guestName}`;
+                
+                // Update meta description dengan nama tamu
+                const metaDescription = document.querySelector('meta[name="description"]');
+                if (metaDescription) {
+                    metaDescription.setAttribute('content', `Undangan pernikahan Yohan & Fifi - Khusus untuk ${guestName}. 14 November 2025`);
+                }
+                
+                // Update Open Graph tags
+                const ogTitle = document.querySelector('meta[property="og:title"]');
+                const ogDescription = document.querySelector('meta[property="og:description"]');
+                const twitterTitle = document.querySelector('meta[property="twitter:title"]');
+                const twitterDescription = document.querySelector('meta[property="twitter:description"]');
+                
+                if (ogTitle) ogTitle.setAttribute('content', `Undangan Pernikahan Yohan & Fifi - Untuk ${guestName}`);
+                if (ogDescription) ogDescription.setAttribute('content', `Kami mengundang ${guestName} untuk menghadiri pernikahan Yohan & Fifi pada 14 November 2025`);
+                if (twitterTitle) twitterTitle.setAttribute('content', `Undangan Pernikahan Yohan & Fifi - Untuk ${guestName}`);
+                if (twitterDescription) twitterDescription.setAttribute('content', `Kami mengundang ${guestName} untuk menghadiri pernikahan Yohan & Fifi pada 14 November 2025`);
+            }
+        }
+
+        // Inisialisasi variabel
+        let currentTheme = localStorage.getItem('theme') || 'auto';
+        let isMusicPlaying = false;
+        const weddingMusic = document.getElementById('weddingMusic');
+        const musicToggle = document.getElementById('musicToggle');
+        
+        // Fungsi untuk membuka undangan
+        function openInvitation() {
+            document.getElementById('welcome').style.opacity = '0';
+            setTimeout(function() {
+                document.getElementById('welcome').style.display = 'none';
+                document.getElementById('root').style.opacity = '1';
+                document.getElementById('button-theme').classList.remove('d-none');
+                musicToggle.classList.add('show');
+                
+                // Mulai countdown
+                startCountdown();
+                
+                // Mulai slideshow background
+                startSlideshow();
+                
+                // Trigger animasi fade-in untuk semua elemen di home section
+                setTimeout(() => {
+                    document.querySelectorAll('.home-fade-up-zoom').forEach(el => {
+                        el.classList.add('animated');
+                    });
+                }, 100);
+                
+                // Coba putar musik
+                weddingMusic.play().then(() => {
+                    isMusicPlaying = true;
+                    musicToggle.classList.add('playing');
+                    musicToggle.querySelector('i').className = 'fas fa-pause';
+                }).catch(error => {
+                    console.log('Autoplay diblokir, memerlukan interaksi pengguna');
+                    // Tetap update tombol meski autoplay diblokir
+                    musicToggle.classList.add('playing');
+                    musicToggle.querySelector('i').className = 'fas fa-pause';
+                    isMusicPlaying = true;
+                });
+            }, 500);
+        }
+        
+        // Fungsi untuk toggle tema
+        function toggleTheme() {
+            currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-bs-theme', currentTheme);
+            localStorage.setItem('theme', currentTheme);
+        }
+        
+        // Kontrol musik
+        musicToggle.addEventListener('click', function() {
+            if (isMusicPlaying) {
+                weddingMusic.pause();
+                this.classList.remove('playing');
+                this.querySelector('i').className = 'fas fa-volume-up';
+            } else {
+                weddingMusic.play().then(() => {
+                    this.classList.add('playing');
+                    this.querySelector('i').className = 'fas fa-pause';
+                }).catch(error => {
+                    console.log('Gagal memutar musik:', error);
+                });
+            }
+            isMusicPlaying = !isMusicPlaying;
+        });
+        
+        // Fungsi countdown
+        function startCountdown() {
+            const weddingDate = new Date('November 14, 2025 08:00:00').getTime();
+            
+            function updateCountdown() {
+                const now = new Date().getTime();
+                const distance = weddingDate - now;
+                
+                if (distance < 0) {
+                    document.getElementById('day').textContent = '0';
+                    document.getElementById('hour').textContent = '0';
+                    document.getElementById('minute').textContent = '0';
+                    document.getElementById('second').textContent = '0';
+                    return;
+                }
+                
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+                
+                document.getElementById('day').textContent = days;
+                document.getElementById('hour').textContent = hours;
+                document.getElementById('minute').textContent = minutes;
+                document.getElementById('second').textContent = seconds;
+            }
+            
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+        }
+        
+        // Background Slideshow Functionality
+        function startSlideshow() {
+            const slides = document.querySelectorAll('.story-slide');
+            let currentSlide = 0;
+            const slideDuration = 5000; // 5 seconds
+            
+            function showNextSlide() {
+                // Remove active class from current slide
+                slides[currentSlide].classList.remove('active');
+                
+                // Move to next slide
+                currentSlide = (currentSlide + 1) % slides.length;
+                
+                // Add active class to new slide
+                slides[currentSlide].classList.add('active');
+            }
+            
+            // Start slideshow
+            setInterval(showNextSlide, slideDuration);
+        }
+        
+        // Fungsi untuk menyimpan ke Google Calendar
+        function saveToCalendar() {
+            // Detail acara
+            const eventTitle = "Pernikahan Yohan & Fifi";
+            const eventDate = "20251114"; // Format: YYYYMMDD
+            const eventTime = "090000"; // Format: HHMMSS
+            const eventEndTime = "230000"; // Format: HHMMSS
+            const eventLocation = "Gereja St. Yosep Bajawa & Auditorium Jhon-Thom Bajawa";
+            const eventDetails = "Pemberkatan Nikah: 09.00 WITA di Gereja St. Yosep Bajawa\nResepsi: Sesi 1: 13.00-17.00 WITA, Sesi 2: 19.00 WITA-selesai di Auditorium Jhon-Thom Bajawa";
+            
+            // Membuat URL untuk Google Calendar
+            const googleCalendarUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(eventTitle)}&dates=${eventDate}T${eventTime}Z/${eventDate}T${eventEndTime}Z&details=${encodeURIComponent(eventDetails)}&location=${encodeURIComponent(eventLocation)}`;
+            
+            // Buka Google Calendar di tab baru
+            window.open(googleCalendarUrl, '_blank');
+        }
+        
+        // Fungsi untuk menampilkan rekening bank
+        document.getElementById('showBankAccounts').addEventListener('click', function() {
+            const bankAccounts = document.getElementById('bankAccounts');
+            if (bankAccounts.style.display === 'block') {
+                bankAccounts.style.display = 'none';
+            } else {
+                bankAccounts.style.display = 'block';
+                // Trigger animasi untuk bank accounts
+                setTimeout(() => {
+                    document.querySelectorAll('#bankAccounts .gift-fade-up').forEach(el => {
+                        el.classList.add('animated');
+                    });
+                }, 100);
+            }
+        });
+        
+        // FUNGSI COPY YANG DIPERBAIKI UNTUK ANDROID
+        function copyToClipboard(text) {
+            // Method 1: Modern clipboard API
+            if (navigator.clipboard && window.isSecureContext) {
+                return navigator.clipboard.writeText(text).then(() => {
+                    return true;
+                }).catch(err => {
+                    console.log('Modern clipboard API failed, trying fallback:', err);
+                    return fallbackCopyToClipboard(text);
+                });
+            } else {
+                // Method 2: Fallback untuk browser lama/Android
+                return fallbackCopyToClipboard(text);
+            }
+        }
+
+        // Fallback method untuk menyalin teks
+        function fallbackCopyToClipboard(text) {
+            return new Promise((resolve, reject) => {
+                try {
+                    // Buat elemen textarea sementara
+                    const textArea = document.createElement('textarea');
+                    textArea.value = text;
+                    
+                    // Buat elemen tidak terlihat
+                    textArea.style.position = 'fixed';
+                    textArea.style.top = '0';
+                    textArea.style.left = '0';
+                    textArea.style.width = '2em';
+                    textArea.style.height = '2em';
+                    textArea.style.padding = '0';
+                    textArea.style.border = 'none';
+                    textArea.style.outline = 'none';
+                    textArea.style.boxShadow = 'none';
+                    textArea.style.background = 'transparent';
+                    textArea.style.opacity = '0';
+                    
+                    document.body.appendChild(textArea);
+                    
+                    // Pilih dan salin teks
+                    textArea.focus();
+                    textArea.select();
+                    
+                    // Untuk perangkat mobile, kita perlu set selection range
+                    if (textArea.setSelectionRange) {
+                        textArea.setSelectionRange(0, 99999);
+                    }
+                    
+                    const successful = document.execCommand('copy');
+                    document.body.removeChild(textArea);
+                    
+                    if (successful) {
+                        resolve(true);
+                    } else {
+                        reject(new Error('Fallback copy method failed'));
+                    }
+                } catch (err) {
+                    reject(err);
+                }
+            });
+        }
+
+        // Event listener untuk tombol salin yang diperbaiki
+        document.querySelectorAll('.copy-btn').forEach(button => {
+            // Tambahkan event listener untuk touch (mobile)
+            button.addEventListener('touchstart', function(e) {
+                e.preventDefault();
+            }, { passive: false });
+            
+            // Event listener utama untuk click
+            button.addEventListener('click', function() {
+                const accountNumber = this.getAttribute('data-account');
+                
+                copyToClipboard(accountNumber).then(success => {
+                    // Berikan feedback visual bahwa teks berhasil disalin
+                    const originalText = this.innerHTML;
+                    this.innerHTML = '✓ Tersalin!';
+                    this.classList.add('copied');
+                    
+                    // Reset tombol setelah 2 detik
+                    setTimeout(() => {
+                        this.innerHTML = originalText;
+                        this.classList.remove('copied');
+                    }, 2000);
+                    
+                }).catch(err => {
+                    console.error('Gagal menyalin:', err);
+                    
+                    // Fallback untuk user - tampilkan teks untuk disalin manual
+                    alert(`Gagal menyalin otomatis. Silakan salin manual: ${accountNumber}`);
+                    
+                    // Coba select teks untuk memudahkan copy manual
+                    const tempInput = document.createElement('input');
+                    tempInput.value = accountNumber;
+                    document.body.appendChild(tempInput);
+                    tempInput.select();
+                    tempInput.setSelectionRange(0, 99999);
+                    document.body.removeChild(tempInput);
+                });
+            });
+        });
+        
+        // INTERSECTION OBSERVER YANG DIPERBAIKI
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, observerOptions);
+
+        // Observe semua elemen dengan class animasi
+        document.addEventListener('DOMContentLoaded', function() {
+            const animatedElements = document.querySelectorAll('.animate-on-scroll');
+            animatedElements.forEach(el => {
+                observer.observe(el);
+            });
+        });
+        
+        // Inisialisasi saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set tema
+            document.documentElement.setAttribute('data-bs-theme', currentTheme);
+            
+            // Sembunyikan root di awal
+            document.getElementById('root').style.opacity = '0';
+            
+            // Tampilkan welcome di awal
+            document.getElementById('welcome').style.opacity = '1';
+            
+            // Tampilkan nama tamu jika ada di URL
+            displayGuestName();
+        });
+    </script>
+</body>
+</html>
